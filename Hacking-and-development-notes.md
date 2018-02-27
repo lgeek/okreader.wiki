@@ -42,3 +42,12 @@ You need to be connected over SSH to do this, as the terminal emulator is part o
 1. You should see some output as koreader starts up, and be left with a working touchscreen.
 
 When finished debugging, you can Ctrl+C to stop koreader, and use the `reboot` command to restart your kobo.
+
+# Internal storage partition shows as unformatted on Windows when connecting over USB
+Edit `/etc/rc.local`, and change the line that reads
+
+    modprobe g_file_storage file=$DATA_PART
+
+to
+
+    modprobe g_file_storage file=$DATA_PART removable=y
