@@ -5,6 +5,8 @@ Useful notes for tweaking or debugging okreader installs.
 1. Wait about five seconds
 1. Slide the powerswitch again to boot the Kobo.
 
+If your kobo hasn't hung, you may also be able to use the `reboot` command in the terminal emulator, or over SSH.
+
 Don't use the "reset" switch (the small hole on the bottom of the kobo, near the micro USB port).  On at least the Kobo Glo, this will corrupt your okreader install!
 
 # Setting a root password:
