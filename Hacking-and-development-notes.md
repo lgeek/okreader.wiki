@@ -69,4 +69,6 @@ Over SSH, or in the terminal editor:
 1. Remove the existing (empty) folder from the root filesystem: `rm /opt/koreader/data/dict`
 1. Create a symlink on the root fs to the folder on the sdcard: `cd /opt/koreader/data && mklink -s /mnt/external/dict`
 
+If you don't use an external sdcard, you can substitute `/mnt/nboard/dict` in the commands above, and you'll be able to upload dictionaries over USB.
+
 You may need to restart the Kobo after adding new dictionaries.  Dictionaries can be tested using the "Dictionary lookup" command on koreader's search menu.bb
